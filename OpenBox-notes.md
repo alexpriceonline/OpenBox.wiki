@@ -18,4 +18,4 @@ var foo = "foo".concat(""); // "foo"
 
 Monoids are associative `1 + (1 + 1) === (1 + 1) + 1`
 
-Monoids are safe because they have this _empty_ starting value for `concat`.
+Monoids are safe because they have this _empty_ starting value. Meaning we can use `reduce` etc.
