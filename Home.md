@@ -6,7 +6,7 @@ The idea of `fold`ing is to remove a value from a type. This can be removing a s
 
 ## Semi-groups
 
-A semi-group is any type that has a `concat` method. JavaScript has a few built in semi-groups: `String` and `Array` for example.
+A semi-group is any type that has a `concat` method. JavaScript has a few built in semi-groups: `String` and `Array` for example. When we think of "combining" things, we should be thinking about semi-groups.
 
 If a data structure is made up of semi-groups, it too is a semi-group.
 
