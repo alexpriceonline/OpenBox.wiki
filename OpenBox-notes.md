@@ -2,7 +2,12 @@
 
 A functor is any type with a `.map()` method that obeys these laws:
 
-- Preservation of function composition while mapping: `fx.map(f).map(g) == fx.map(x => g(f(x)))`
+- Preservation of function composition while mapping:
+
+```
+fx.map(f).map(g) == fx.map(x => g(f(x)))
+```
+
 - `fx.map(id) == id(fx)` where `id` is some identity function (`const id = x => x;`)
 
 
