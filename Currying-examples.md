@@ -1,3 +1,5 @@
+When writing curried functions, we want to make our data the last value as it makes composing functions easier.
+
 ```JS
 // divider comes first seen as customiser
 const modulo = dvr => dvd => dvd % dvr
