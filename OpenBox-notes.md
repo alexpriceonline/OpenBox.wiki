@@ -32,3 +32,9 @@ Monoids are safe because they have this _empty_ starting value. Meaning we can u
 ## `fold()`
 
 The idea of `fold`ing is to remove a value from a type. This can be removing a single value from a `Box` or summing all of the values in a `List`.
+
+## Different types for different applications
+
+- *Either* is for error handling
+- *Task* is for side effects
+- *List* is for non-determinism
