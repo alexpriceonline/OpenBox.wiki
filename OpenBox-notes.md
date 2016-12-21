@@ -10,6 +10,9 @@ fx.map(f).map(g) == fx.map(x => g(f(x)))
 
 - `fx.map(id) == id(fx)` where `id` is some identity function (`const id = x => x;`)
 
+## Monads
+
+Any type that has an `of()` and a `chain()` method is a monad.
 
 ## Semi-groups
 
