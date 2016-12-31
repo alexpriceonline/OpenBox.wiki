@@ -2,7 +2,7 @@
 
 So it all finally _clicked_ for me while sleeping, the night after doing around 3 days of solid FP videos, reading and tutorials.
 
-The principles of FP are simple, just write pure functions as much as possible.
+**The principles of FP are simple, just write pure functions as much as possible.**
 
 The tricky bits come when you start trying to use custom types. In this project these are the _containers_ like `Box` and `Either`. We start learning about *functors*, *semi-groups* and *monads*, but they mean nothing to a new functional programmer.
 
